@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Module Graph"
+  short_description: "Generate project module maps as standalone HTML"
+  default_prompt: "Use $project-module-graph to create a standalone HTML module graph for this repository."
